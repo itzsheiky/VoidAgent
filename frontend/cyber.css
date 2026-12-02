@@ -1,0 +1,260 @@
+/* Cyber Protection Workspace Styles - Liquid Void Design */
+.cyber-workspace {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: lv-page 0.25s ease-out;
+}
+
+.cyber-nav {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 6px 4px;
+  scrollbar-width: none;
+  border-bottom: 1px solid #e1c7ff1f;
+  margin-bottom: 10px;
+}
+.cyber-nav::-webkit-scrollbar { display: none; }
+
+.cyber-tab {
+  background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(40,30,60,0.25)) !important;
+  border: 1px solid rgba(210,180,255,0.2) !important;
+  border-radius: 20px !important;
+  padding: 7px 16px !important;
+  font-size: 12px !important;
+  color: var(--lv-secondary) !important;
+  cursor: pointer;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  transition: all 0.18s ease;
+}
+.cyber-tab:hover {
+  background: rgba(166,108,255,0.18) !important;
+  border-color: rgba(200,160,255,0.45) !important;
+  color: #fff !important;
+}
+.cyber-tab.active {
+  background: linear-gradient(135deg, #9f55e8cc, #7c3aed88) !important;
+  border-color: #d8b4fe !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 16px rgba(168,85,247,0.35), inset 0 1px 0 rgba(255,255,255,0.3);
+}
+
+/* Central Drag and Drop Upload Zone */
+.cyber-dropzone {
+  border: 2px dashed rgba(186,134,250,0.4);
+  border-radius: 26px;
+  padding: 40px 24px;
+  text-align: center;
+  background: linear-gradient(145deg, rgba(255,255,255,0.04), rgba(28,19,45,0.35));
+  backdrop-filter: blur(20px);
+  position: relative;
+  transition: all 0.22s ease;
+  cursor: pointer;
+}
+.cyber-dropzone:hover, .cyber-dropzone.dragover {
+  border-color: #c084fc;
+  background: linear-gradient(145deg, rgba(168,85,247,0.14), rgba(40,24,65,0.45));
+  box-shadow: 0 0 30px rgba(168,85,247,0.25), inset 0 0 15px rgba(192,132,252,0.15);
+  transform: scale(1.008);
+}
+.cyber-dropzone-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 14px;
+  color: #c084fc;
+  filter: drop-shadow(0 0 14px rgba(168,85,247,0.4));
+}
+.cyber-dropzone h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: #f7f4ff;
+}
+.cyber-dropzone p {
+  font-size: 13px;
+  color: var(--lv-secondary);
+  margin: 0 0 18px;
+  max-width: 580px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.cyber-dropzone-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Security Status Badges & Cards */
+.security-verdict {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-radius: 18px;
+  margin: 16px 0;
+  font-size: 14px;
+  font-weight: 550;
+  backdrop-filter: blur(16px);
+}
+.security-verdict.state-threat {
+  background: linear-gradient(135deg, rgba(244,63,94,0.22), rgba(136,19,55,0.4));
+  border: 1px solid rgba(251,113,133,0.5);
+  color: #fecdd3;
+  box-shadow: 0 0 20px rgba(244,63,94,0.2);
+}
+.security-verdict.state-suspicious {
+  background: linear-gradient(135deg, rgba(245,158,11,0.22), rgba(120,53,15,0.4));
+  border: 1px solid rgba(251,191,36,0.5);
+  color: #fef3c7;
+  box-shadow: 0 0 20px rgba(245,158,11,0.2);
+}
+.security-verdict.state-safe {
+  background: linear-gradient(135deg, rgba(16,185,129,0.18), rgba(6,78,59,0.35));
+  border: 1px solid rgba(52,211,153,0.45);
+  color: #d1fae5;
+  box-shadow: 0 0 20px rgba(16,185,129,0.15);
+}
+.security-verdict.state-incomplete, .security-verdict.state-unavailable {
+  background: linear-gradient(135deg, rgba(148,163,184,0.15), rgba(30,41,59,0.35));
+  border: 1px solid rgba(148,163,184,0.3);
+  color: #e2e8f0;
+}
+
+/* File Staging List */
+.staging-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 16px 0;
+}
+.staging-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(210,180,255,0.15);
+  transition: all 0.16s ease;
+}
+.staging-item:hover {
+  background: rgba(255,255,255,0.07);
+  border-color: rgba(210,180,255,0.3);
+}
+.staging-item-icon {
+  width: 28px;
+  height: 28px;
+  color: #c084fc;
+}
+.staging-item-details {
+  flex: 1;
+  min-width: 0;
+}
+.staging-item-name {
+  font-weight: 550;
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.staging-item-meta {
+  font-size: 11px;
+  color: var(--lv-secondary);
+}
+
+/* Progress Bar */
+.cyber-progress-wrap {
+  margin: 14px 0;
+}
+.cyber-progress-bar {
+  height: 8px;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.1);
+  overflow: hidden;
+  position: relative;
+}
+.cyber-progress-fill {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+  border-radius: 6px;
+  transition: width 0.2s ease;
+  box-shadow: 0 0 10px #c084fc88;
+}
+
+/* Overview Stat Counters */
+.overview-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin: 14px 0;
+}
+.stat-box {
+  padding: 18px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(30,22,48,0.3));
+  border: 1px solid rgba(215,185,255,0.2);
+}
+.stat-box h4 {
+  margin: 0 0 6px;
+  font-size: 12px;
+  color: var(--lv-secondary);
+  font-weight: 500;
+}
+.stat-box .stat-num {
+  font-size: 26px;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* Evidence Cards */
+.evidence-card {
+  margin: 12px 0;
+  padding: 16px;
+  border-radius: 16px;
+  background: rgba(14,10,24,0.65);
+  border: 1px solid rgba(210,180,255,0.18);
+  font-size: 12px;
+}
+.evidence-card h4 {
+  margin: 0 0 10px;
+  font-size: 14px;
+  color: #d8b4fe;
+}
+.evidence-item {
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  display: flex;
+  gap: 10px;
+}
+.evidence-item:last-child {
+  border-bottom: none;
+}
+.evidence-tag {
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+  height: fit-content;
+}
+.tag-confirmed {
+  background: rgba(244,63,94,0.25);
+  color: #fda4af;
+  border: 1px solid rgba(244,63,94,0.4);
+}
+.tag-heuristic {
+  background: rgba(245,158,11,0.25);
+  color: #fde68a;
+  border: 1px solid rgba(245,158,11,0.4);
+}
+.tag-info {
+  background: rgba(56,189,248,0.2);
+  color: #bae6fd;
+  border: 1px solid rgba(56,189,248,0.3);
+}

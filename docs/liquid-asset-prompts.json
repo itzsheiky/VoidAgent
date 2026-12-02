@@ -1,0 +1,16 @@
+{
+  "generator": "built-in image_gen",
+  "reference": "User-supplied Cosmic AI Command Center.png (style reference only)",
+  "assets": [
+    {
+      "key": "cosmic",
+      "prompt": "Create an original premium desktop app decorative BACKGROUND ONLY inspired by the attached design reference's cosmic environment. Absolutely NO UI, text, logo, panels, cards, mascot or controls. Wide landscape 16:10 composition, deep nearly-black obsidian space #05040A. A cinematic violet-black hole with luminous lavender accretion disk in the upper-right quadrant, fine sparse stars, soft wisps of violet nebula. Lower 15 percent has elegant glossy violet liquid-glass waves/reflections. Left half and center very dark quiet negative space for real UI text. Sophisticated photorealistic high-end CGI, silky lighting, rich black shadows, restrained lavender highlights. Reference image is visual style/composition reference only. The output is standalone environment artwork, not a screenshot.",
+      "transparent_background": false
+    },
+    {
+      "key": "mascot",
+      "prompt": "Create one original VoidAgent mascot as a high-resolution isolated transparent-background 3D render. Reference image provides the mascot's visual target ONLY: cute futuristic floating obsidian-glass creature, glossy rounded black glass body, two expressive vertical luminous lavender eyes, reflective translucent purple rim, small rounded feet and arms, swept-back asymmetrical wizard-like glass crest and short side fins, a thin violet orbital ring around body. Three-quarter front view. Include a small elegant floating pedestal made of concentric purple light rings beneath its feet, tightly contained as part of isolated character. Premium polished CGI product render, detailed material highlights, friendly intelligent expression. No text, no speech bubble, no UI, no rectangular background, no nebula. Genuine alpha transparency around all edges. Keep entire creature and pedestal within image with some breathing room.",
+      "transparent_background": true
+    }
+  ]
+}
